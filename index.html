@@ -14,6 +14,19 @@
     /* Navbar: spaziatura uguale tra tutte le voci */
     .navbar { --bs-navbar-nav-link-padding-x: .9rem; }
 
+    /* Saldi: si nota, ma senza urlare */
+    .nav-saldi {
+      display: inline-flex; align-items: center; gap: .4rem;
+      color: #c8102e;
+      font-weight: 600;
+    }
+    .nav-saldi:hover, .nav-saldi:focus { color: #9e0c24; }
+    .nav-saldi .badge {
+      font-size: .7rem; font-weight: 600;
+      color: #c8102e;
+      background: #fde8eb;
+    }
+
     /* Box composizione: testo in alto, immagine che riempie lo spazio rimasto */
     .box-tessuto { display: flex; flex-direction: column; }
     .box-tessuto .tessuto-cornice {
@@ -115,7 +128,7 @@
             </div>
           </div>
 
-          <a class="nav-link text-danger fw-bold" href="#">SALDI</a>
+          <a class="nav-link nav-saldi" href="#">Saldi <span class="badge rounded-pill">fino a -35%</span></a>
           <a class="nav-link" href="#">Marchi</a>
           <a class="nav-link" href="#">Carta regalo</a>
         </div>
